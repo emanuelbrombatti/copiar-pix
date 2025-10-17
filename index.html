@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Copiar — toque para copiar</title>
+<title>Copiar PIX</title>
 <style>
   :root{--bg:#f6f7fb;--card:#fff;--muted:#666}
   html,body{height:100%;margin:0;font-family:system-ui,Arial,sans-serif;background:var(--bg);color:#111}
@@ -12,10 +12,11 @@
   h1{margin:0 0 8px;font-size:18px}
   p.hint{margin:6px 0 14px;color:var(--muted)}
   pre{white-space:pre-wrap;word-break:break-word;background:#f4f6fb;padding:14px;border-radius:10px;max-height:300px;overflow:auto;border:1px dashed #e6e9f2}
-  button.big{margin-top:12px;padding:14px 18px;font-size:17px;border-radius:10px;border:0;cursor:pointer;box-shadow:0 6px 12px rgba(0,0,0,0.06)}
+  button.big{margin:15px;padding:14px 18px;font-size:17px;border-radius:10px;border:0;cursor:pointer;}
   .ok{color:green}
   .err{color:#b33}
-  footer{margin-top:12px;color:var(--muted);font-size:13px}
+  .logo{height:50px;margin: 15px;}
+  footer{margin-top:12px;color:var(--muted);font-size:12px;font-style: italic;}
   @media (hover:none){ button.big{font-size:18px;padding:16px} }
 </style>
 </head>
@@ -27,7 +28,8 @@
     <pre id="txt">Carregando...</pre>
     <button class="big" id="copyBtn">Copiar agora</button>
     <div id="status" aria-live="polite"></div>
-    <footer>Se não funcionar, selecione o texto e copie manualmente (Ctrl/Cmd+C).</footer>
+    <img class="logo" src="https://ferga.com.br/wp-content/uploads/elementor/thumbs/logo-em-alta-1-qke7j6aep5njn95t6mygkhzhys4i5kfmi6ozk7sxkw.png" alt="">
+    <footer>Esta ferramenta foi desenvolvida exclusivamente para facilitar o processo de PIX e não possui qualquer outro propósito, inclusive comercial. <br> O uso da ferramenta deve respeitar as leis vigentes e quaisquer responsabilidades decorrentes de usos inadequados são de inteira responsabilidade do usuário</footer>
   </div>
 </div>
 
